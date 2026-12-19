@@ -27,6 +27,10 @@ Every feature is built, flown and log-verified on my own ship.
   Hornet, Strike Eagle, Apache, C-130J and more, adding an opt-in **C-130J
   CARP** gunship bombing-solution feature →
   [CaptMikeDK/dcs-dtc](https://github.com/CaptMikeDK/dcs-dtc)
+- 🌦️ **DCS LASTE script** — MOOSE Lua for the A-10C: pulls live wind,
+  temperature and QNH from the mission and formats them straight into the
+  CDU, so your low-level deliveries hit where the pipper says →
+  [CaptMikeDK/DCS-LASTE-Script](https://github.com/CaptMikeDK/DCS-LASTE-Script)
 
 If it flies you home safe, keep the coffee coming:
 
