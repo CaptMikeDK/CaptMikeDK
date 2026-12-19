@@ -1,8 +1,25 @@
-### Hi, I'm CaptMike 👋
+### Hi, I'm CaptMike 👋 — o7, Commanders
 
-I build **EDAutopilot for Elite Dangerous** — a Python autopilot assistant
-with FSD route assist, supercruise assist, automated planetary entry and
-landing, fuel-stop handling and a voice butler that keeps you informed.
+A Commander who got tired of flying the same routes by hand, so I build my
+own tools. **EDAutopilot** is my autopilot for *Elite Dangerous*: it flies
+the ship — jumps, supercruise, even the landing — while I watch the stars.
+
+**On the hangar right now (V2.0.0):**
+
+- 🪐 **Planetary entry & landing** — pick a world, hand over control, and it
+  noses over, aerobrakes, descends and touches down. Fresh build, now in
+  test flights — every landing log tunes the next one.
+- 🗺️ **FSD route assist** — Spansh routes with neutron-star routing, flown
+  jump by jump
+- 🚀 **Supercruise assist** — aligns on target and holds it, with per-ship
+  roll/pitch/yaw curves calibrated on my own ship
+- ⛽ **Refuel discipline** — scoops en route, plus a low-fuel emergency that
+  finds the nearest star and copies it for the galaxy map
+- 🎙️ **Voice butler** — announces jumps, first footfalls and ELW worlds, and
+  warns before the tank runs dry
+- 🖥️ **Cockpit overlay** — route, fuel, ETA and landing status, live in game
+
+Every feature is built, flown and log-verified on my own ship.
 
 If it flies you home safe, keep the coffee coming:
 
