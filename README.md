@@ -21,6 +21,13 @@ the ship — jumps, supercruise, even the landing — while I watch the stars.
 
 Every feature is built, flown and log-verified on my own ship.
 
+**Also in the hangar — DCS World:**
+
+- ✈️ **DTC for DCS** — my fork of the data-cartridge uploader for the F-16,
+  Hornet, Strike Eagle, Apache, C-130J and more, adding an opt-in **C-130J
+  CARP** gunship bombing-solution feature →
+  [CaptMikeDK/dcs-dtc](https://github.com/CaptMikeDK/dcs-dtc)
+
 If it flies you home safe, keep the coffee coming:
 
 <a href='https://ko-fi.com/captmike29632' target='_blank'><img src='https://ko-fi.com/img/githubbutton_sm.svg' alt='Buy me a coffee on Ko-fi' height='36'></a>
