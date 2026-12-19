@@ -32,6 +32,13 @@ Every feature is built, flown and log-verified on my own ship.
   CDU, so your low-level deliveries hit where the pipper says →
   [CaptMikeDK/DCS-LASTE-Script](https://github.com/CaptMikeDK/DCS-LASTE-Script)
 
+**For anyone who wants to try a local LLM:**
+
+- 🤖 **Local AI coding stack** — Strata + Qwen4-35B-A3B on a single RTX 3080
+  12 GB with OpenCode as the client: measured benchmarks, cost comparison
+  and an install guide — nothing leaves the machine →
+  [CaptMikeDK/local-llm-strata-opencode](https://github.com/CaptMikeDK/local-llm-strata-opencode)
+
 If it flies you home safe, keep the coffee coming:
 
 <a href='https://ko-fi.com/captmike29632' target='_blank'><img src='https://ko-fi.com/img/githubbutton_sm.svg' alt='Buy me a coffee on Ko-fi' height='36'></a>
